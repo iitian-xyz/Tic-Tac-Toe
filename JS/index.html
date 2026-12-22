@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Play the classic Tic Tac Toe game with a friend. A simple, interactive game inspired by timeless pen-and-paper battles. Make your move, outsmart your opponent, and claim victory!">
+    <meta name="author" content="Pavan Patil">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <p id="startline">#The Classic Paper Game#</p>
+        <h1 id="title">Tic Tac Toe</h1>
+        <p id="tagline">Two players. Nine squares. One winner.</p>
+
+    </header>
+    <main>
+        <section class="dashboard">
+            <div class="stat">
+                <p class="name">PLAYER X</p>
+                <p class="number" id="xnum">00</p>
+            </div>
+            <div class="stat">
+                <p class="name">DRAW</p>
+                <p class="number" id="drawnum">00</p>
+            </div>
+            <div class="stat">
+                <p class="name">PLAYER O</p>
+                <p class="number" id="onum">00</p>
+            </div>
+        </section>
+        <p id="turn">Player X's turn</p>
+        <section class="base">
+            <div id="block1"></div>
+            <div id="block2"></div>
+            <div id="block3"></div>
+            <div id="block4"></div>
+            <div id="block5"></div>
+            <div id="block6"></div>
+            <div id="block7"></div>
+            <div id="block8"></div>
+            <div id="block9"></div>
+        </section>
+    </main>
+    <footer>
+        <button id="rsbtn">Restart Game</button>
+        <p id="lastline">Made for the love of the game❤️</p>
+    </footer>
+    <dialog id="result">
+        <h2 id="winp">Player X Wins! 🎉</h2>
+        <p id="line">Three in a row. Well played!</p>
+        <button id="plya">Play Again</button>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+
+</html>
